@@ -73,6 +73,21 @@ body.course-page{background:#f3f7fb}
 .doc:hover{border-color:#bd9040;background:#fff7e6}
 .doc::before{content:"PDF";font-size:.62rem;font-weight:800;letter-spacing:.04em;background:#102a4c;color:#f6d590;border-radius:4px;padding:1px 5px}
 .doc.file::before{content:"ไฟล์"}
+/* Keep weekly downloads with the lesson heading, before any video. */
+.ep-head.has-docs{display:grid;grid-template-columns:auto minmax(0,1fr) fit-content(46%);row-gap:12px}
+.ep-head.has-docs > div{min-width:0;overflow-wrap:anywhere}
+.ep-docs{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+.ep-docs .doc{min-height:44px;max-width:100%}
+.ep-docs .doc::before{flex:none}
+.ep-head.multiple-docs{grid-template-columns:auto minmax(0,1fr) fit-content(68%)}
+@media(max-width:700px){
+  .ep-head.has-docs{grid-template-columns:auto minmax(0,1fr);column-gap:12px}
+  .ep-head.has-docs .ep-docs{grid-column:2;grid-row:1}
+  .ep-head.has-docs .ep-title{grid-column:1/-1;grid-row:2}
+  .ep-head.multiple-docs .ep-title{grid-column:2;grid-row:1}
+  .ep-head.multiple-docs .ep-docs{grid-column:1/-1;grid-row:2}
+  .ep-docs .doc{padding:7px 11px}
+}
 .status{margin:0;color:#5d6d80;font-size:.86rem}
 .break{display:flex;align-items:center;gap:14px;margin:28px 0;font-weight:800;color:#7a5a17}
 .break::before,.break::after{content:"";flex:1;border-top:2px dashed #c9a24b}
