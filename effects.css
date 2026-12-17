@@ -1,0 +1,76 @@
+/* Motion and visual effects shared by the homepage and the course pages.
+   Everything that moves sits inside prefers-reduced-motion:no-preference. */
+.progress{position:fixed;left:0;top:0;width:100%;height:3px;z-index:60;pointer-events:none;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#bd9040,#ffe3a6)}
+header.top{transition:box-shadow .25s}
+header.top.scrolled{box-shadow:0 10px 26px #04142b24}
+.to-top{position:fixed;right:18px;bottom:18px;z-index:30;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#08213f;color:#f6d590;border:1px solid #bd9040;text-decoration:none;font-size:1.3rem;font-weight:700;box-shadow:0 8px 22px #04142b55;opacity:0;visibility:hidden;transform:translateY(12px)}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.spot{display:none}
+[data-look=navy] .spot{display:block;position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(440px circle at var(--mx,62%) var(--my,28%),#f6d59026,transparent 62%)}
+
+/* Teaser shown over a course cover on hover or keyboard focus */
+.peek{position:absolute;inset:0;display:flex;align-items:flex-end;padding:14px 16px;font-size:.98rem;font-weight:700;line-height:1.5;color:#fff;background:linear-gradient(transparent 5%,#061a34f0);opacity:0;pointer-events:none}
+@media (hover:hover){.course:hover .peek{opacity:1}}
+.course:focus-within .peek{opacity:1}
+
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  header.top{view-transition-name:site-header}
+
+  .to-top{transition:opacity .25s,transform .25s,visibility .25s}
+  .peek{transition:opacity .3s}
+
+  /* Entrance of the hero text, once per page load */
+  .intro-anim>*{animation:rise .75s cubic-bezier(.2,.7,.2,1) both}
+  .intro-anim>*:nth-child(2){animation-delay:.08s}
+  .intro-anim>*:nth-child(3){animation-delay:.16s}
+  .intro-anim>*:nth-child(4){animation-delay:.24s}
+  .intro-anim>*:nth-child(5){animation-delay:.32s}
+  .intro-anim>*:nth-child(6){animation-delay:.4s}
+  .hero .portrait{animation:portrait-in .9s .1s cubic-bezier(.2,.7,.2,1) both}
+
+  /* Slow drift of the hero artwork; uses `scale`/`translate` so existing transforms stay */
+  [data-look=navy] .panorama::before{animation:drift 24s ease-in-out infinite alternate}
+
+  /* Bridge and truss drawings draw themselves */
+  .draw path:not([stroke-dasharray]){stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .15s ease forwards}
+  .draw path:nth-of-type(3n){animation-delay:.45s}
+  .draw path:nth-of-type(3n+1){animation-delay:.3s}
+
+  /* Gold shine across the main buttons */
+  .hero .cta .btn,.btn-gold,.btn-line{position:relative;overflow:hidden}
+  .hero .cta .btn::after,.btn-gold::after,.btn-line::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,#ffffff80,transparent);pointer-events:none}
+  .hero .cta .btn:hover::after,.btn-gold:hover::after,.btn-line:hover::after{left:130%;transition:left .65s ease}
+  .ripple{position:absolute;border-radius:50%;pointer-events:none;background:#bd904066;width:20px;height:20px;margin:-10px 0 0 -10px;animation:ripple .65s ease-out forwards}
+
+  /* Scroll reveal: classes are added by effects.js only to content below the fold */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* 3D tilt light on course cards (pointer devices) */
+  .course.tilting{transition:transform .08s linear,box-shadow .2s,border-color .2s}
+  .course.tilting .cover::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),#ffffff59,transparent 48%);pointer-events:none}
+
+  .yt img{transition:transform .5s,filter .3s}
+  .yt:hover img{transform:scale(1.05);filter:brightness(1.07)}
+  .yt:hover .play{transform:scale(1.12)}
+  .play{transition:transform .25s}
+}
+.course .cover{position:relative}
+
+/* Each course keeps its artwork while moving between pages */
+#course-coop .cover,.art[data-slug=coop]{view-transition-name:cover-coop}
+#course-drawing .cover,.art[data-slug=drawing]{view-transition-name:cover-drawing}
+#course-bim .cover,.art[data-slug=bim]{view-transition-name:cover-bim}
+#course-building-1 .cover,.art[data-slug=building-1]{view-transition-name:cover-building-1}
+#course-advanced .cover,.art[data-slug=advanced]{view-transition-name:cover-advanced}
+#course-analysis-2 .cover,.art[data-slug=analysis-2]{view-transition-name:cover-analysis-2}
+#course-materials .cover,.art[data-slug=materials]{view-transition-name:cover-materials}
+#course-building-2 .cover,.art[data-slug=building-2]{view-transition-name:cover-building-2}
+
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes portrait-in{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+@keyframes drift{from{scale:1;translate:0 0}to{scale:1.07;translate:-18px -8px}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes ripple{to{transform:scale(12);opacity:0}}
+@media print{.reveal{opacity:1!important;transform:none!important}.progress,.to-top{display:none}}

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var l=localStorage.getItem('prp-look');if(l==='paper'||l==='navy')document.documentElement.dataset.look=l}catch(e){}</script>
 <title>ผศ.ดร.ปิยรัตน์ เปาเล้ง | ครุศาสตร์โยธา มจพ.</title>
 <meta name="description" content="ผศ.ดร.ปิยรัตน์ เปาเล้ง อาจารย์ภาควิชาครุศาสตร์โยธา มจพ. วิศวกรรมโครงสร้าง วิศวกรรมวัสดุ และ วิศวกรรมระบบราง ห้องเรียน 8 รายวิชา ผลงานวิจัย ประวัติ รางวัล และบริการวิชาการ">
 <link rel="canonical" href="https://ppaoleng.github.io/">
@@ -19,182 +20,10 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="classroom.css">
 <link rel="stylesheet" href="covers.css">
-<script src="classroom.js" defer></script>
-<style>
-/* Homepage A. Reuse the existing course artwork without another image request. */
-.panorama.cover{background:transparent;aspect-ratio:auto;border-radius:0}
-.cover:where(.panorama)::before{inset:auto}
-[data-look=paper] .panorama::before{content:none}
-@media(scripting:none){.palette{display:none!important}}
-:root{--ink:#10294a;--highlight:#f6d590;--rim:#bd9040;--navy:#08213f;--sky:#edf4fb;--muted:#475d76}
-html{scroll-padding-top:72px}
-.wrap,.classroom .wrap{max-width:1232px;padding-inline:24px}
-header.top{background:white;border-bottom:1px solid #d6dfe8}
-.bar{min-height:72px;gap:25px}
-nav{margin-left:auto}
-nav a{font-size:1rem;font-weight:500;padding:9px 14px;border-radius:8px}
-.class-nav{font-weight:700}
-.logo{border:1px solid #ab884a;outline:2px solid var(--dark);outline-offset:1px;width:37px;height:37px;margin:3px;font-size:15px;border-radius:100%}
-.wordmark{font:600 21px/1.08 Georgia,serif;letter-spacing:-.02em}
-.brand .wordmark small{font:700 9px/1.5 Arial,sans-serif;letter-spacing:.21em;margin-top:4px;color:#52617b}
-.palette{gap:9px;font:600 14px/1.3 "Noto Sans Thai",Tahoma,sans-serif;cursor:pointer;color:var(--ink);background:transparent;display:flex;align-items:center;border:1px solid #cdd9e4;border-radius:22px;min-height:40px;padding:7px 14px}
-.palette:hover{background:#e9f1f8}
-[data-look=navy] .moon,[data-look=paper] .sun{display:none}
-.hero{background:linear-gradient(100deg,#fffaf0,#f9f6ef 48%,#e3edf5);padding:38px 0;position:relative;border-bottom:3px solid #c6a159}
-.hero-grid{grid-template-columns:224px minmax(0,1fr);gap:54px;align-items:center}
-.hero .portrait{width:212px;height:278px;order:-1;margin:6px;border-radius:110px 110px 12px 12px;outline:1px solid var(--rim);outline-offset:6px;box-shadow:0 20px 36px #14396123}
-.hero .portrait img{height:100%;width:100%;object-fit:cover;object-position:50% 15%}
-.hero h1{font-size:clamp(2.35rem,3.7vw,3.25rem);font-weight:800;line-height:1.3;margin:14px 0 5px;letter-spacing:-.015em}
-.hero h1 span{display:inline}
-.hero .overline{font-size:.77rem;letter-spacing:.21em;color:#23517a}
-.hero .role{font-size:1.035rem;margin:0;color:#335170;font-weight:500}
-.specialties{margin:20px 0 0;font-weight:700;font-size:clamp(1rem,1.38vw,1.23rem);line-height:1.55;color:var(--dark)}
-.specialties span,.hero .role span{display:inline-block}
-.hero .cta{margin-top:26px;gap:14px}
-.hero .cta .btn{border:1px solid var(--navy);border-radius:8px;padding:11px 21px;line-height:1.5;min-height:48px;display:inline-flex;justify-content:center;align-items:center;gap:18px;font-size:1rem;font-weight:700}
-.hero .cta .btn.alt{background:transparent;color:var(--navy);text-decoration:none;border-color:#8ea2b8}
-.hero .cta .btn.alt:hover{background:#fff}
-.hero .bridge{width:780px;right:-168px;bottom:-94px;opacity:.68;mask-image:linear-gradient(90deg,transparent 12%,#0002 34%,#000 64%);color:#426990}
-.hero .bridge path:nth-child(1){stroke-width:5px}
-.panorama{position:absolute;inset:0;z-index:-1;overflow:hidden}
-[data-look=paper] .panorama{background-image:linear-gradient(#1848760a 1px,transparent 1px),linear-gradient(90deg,#1848760a 1px,transparent 1px);background-size:30px 30px;mask-image:linear-gradient(to right,transparent 40%,#000 88%)}
-[data-look=navy] .hero{color:#fff;background:linear-gradient(104deg,#061a34 0%,#0d2f56 53%,#0c3358)}
-[data-look=navy] .hero .portrait{outline-color:var(--highlight);box-shadow:0 18px 40px #02132799}
-[data-look=navy] .hero .bridge{display:none}
-[data-look=navy] .panorama::before{content:"";position:absolute;right:-16px;top:50%;width:max(54vw,770px);aspect-ratio:2/1;transform:translateY(-50%);background-size:204% 408%;background-position:1% 66.5%;mask-image:linear-gradient(90deg,transparent 1%,#0001 21%,#0005 41%,#000 74%)}
-[data-look=navy] .panorama:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 27%,#072244b0 47%,#0d294c9a 61%,transparent 83%),linear-gradient(0deg,#04142b88,transparent 35%)}
-[data-look=navy] .hero .overline{color:#f4d296}
-[data-look=navy] .hero .overline::before{background:#f4d296}
-[data-look=navy] .hero .role{color:#dbe8f7}
-[data-look=navy] .hero .specialties{color:#fff}
-[data-look=navy] .hero .door{color:#0a2544;background:var(--highlight);border-color:var(--highlight)}
-[data-look=navy] .hero .door svg{color:inherit}
-[data-look=navy] .hero .door:hover{background:#ffe8be}
-[data-look=navy] .hero .cta .btn.alt{color:#fff;border-color:#b6c9dc}
-[data-look=navy] .hero .cta .btn.alt:hover{background:#ffffff21}
-section.classroom{background:linear-gradient(#fff 0%,#f4f7fb 90%);padding:35px 0 55px}
-.course-heading{align-items:center}
-.course-heading .overline{display:none}
-.headline{margin:0;gap:15px}
-.headline h2{font-size:2.12rem;line-height:1.5}
-.headline .count{font-weight:500}
-.searchbox{margin-bottom:0;border-radius:30px;width:305px;min-height:44px;background:#f5f8fb;border-color:#d6dfe9}
-.searchbox input{padding:10px 0;font-size:.95rem}
-.groups{border-bottom:1px solid #d6dfe9;margin:7px 0 22px;gap:26px}
-.groups button{padding:10px 0 11px;font-size:.97rem;min-height:45px;background:none;border:none;border-radius:0;border-bottom:3px solid transparent;color:#465f77}
-.groups button[aria-pressed=true]{background:none;color:var(--dark);border-color:#ae812d;font-weight:700}
-.groups button:hover{color:#184876;border-color:#c7a661}
-.course{box-shadow:0 4px 16px #0b23440b;border-radius:14px}
-.cover span{display:none}
-.caption{border-top:none;padding:18px 16px 20px}
-.caption p{margin:5px 0 0;font-size:.77rem;color:#4b6380;letter-spacing:.025em}
-.caption h3{color:#102c4b}
-.more{font-size:0;position:absolute;z-index:1;pointer-events:none;top:12px;right:12px;background:#fff;color:var(--navy);border:0;border-radius:50%;width:31px;height:31px;justify-content:center;padding:0;box-shadow:0 2px 6px #021a3133;transform:rotate(-45deg);transition:background .2s,transform .22s}
-.more svg{width:17px;height:17px}
-.course:hover .more{background:#ffd891;transform:rotate(0deg)}
-.course:hover .more svg{transform:none}
-.facts{padding-block:28px}
-.block:not(.classroom) .overline{font-size:.73rem;margin-bottom:8px}
-.block:not(.classroom) h2:after{display:none}
-#works .card{border-radius:12px;background:linear-gradient(150deg,#f3f7fb,#fff);border-top:3px solid var(--rim)}
-#service .contact{border-radius:14px}
-@media(max-width:1150px){
- .hero-grid{gap:38px;grid-template-columns:200px 1fr}
- .hero .portrait{width:185px;height:246px}
- .bar{gap:14px}
- nav a{padding:9px 10px}
- [data-look=navy] .panorama::before{right:-80px;mask-image:linear-gradient(90deg,transparent 12%,#0003 54%,#000 88%)}
- .hero .bridge{right:-260px}
- .specialties{max-width:520px}
- .hero .role{font-size:.98rem}
-}
-@media(max-width:920px){
- html{scroll-padding-top:0}
- .bar{display:grid;grid-template-columns:1fr auto;gap:3px;min-height:0;padding-top:12px}
- nav{grid-column:1/-1;grid-row:2}
- .hero-grid{grid-template-columns:170px minmax(0,1fr);gap:28px}
- .hero .portrait{width:155px;height:210px}
- .hero .role,.specialties{max-width:430px}
- .hero .bridge{right:-340px}
- .hero .cta{margin-top:18px}
- .specialties{margin-top:14px}
- .hero .cta .btn{padding:10px 15px}
- nav a{padding:9px 4px;font-size:.93rem}
- [data-look=navy] .panorama::before{right:-160px;opacity:.56}
- .hero .overline{letter-spacing:.16em}
-}
-@media(max-width:740px){
- .wrap,.classroom .wrap{padding-inline:17px}
- .wordmark{font-size:18px}
- .brand .wordmark small{font-size:8px}
- .hero{padding:30px 0 32px}
- .hero-grid{display:block}
- .hero-grid>div:first-child{display:grid;grid-template-columns:104px minmax(0,1fr);grid-template-rows:25px 105px auto auto auto;column-gap:20px;align-items:center}
- .hero-grid .portrait{position:absolute;top:0;left:17px;width:95px;height:116px;outline-offset:4px;border-radius:56px 56px 7px 7px}
- .hero .overline,.hero h1{grid-column:2}
- .hero .overline{font-size:.6rem;letter-spacing:.08em;align-self:end}
- .hero .overline:before{display:none}
- .hero h1{font-size:clamp(1.5rem,6.55vw,2.1rem);margin:4px 0 0;line-height:1.38;align-self:center}
- .hero h1 span{display:block}
- .hero .role,.specialties,.hero .cta{grid-column:1/-1;max-width:none}
- .hero .role{margin-top:20px;font-size:.94rem}
- .hero .specialties{font-size:1.08rem;margin-top:9px;text-wrap:balance}
- .hero .cta{gap:10px;flex-wrap:nowrap;margin-top:22px}
- .hero .cta .btn{gap:8px;font-size:.94rem;padding:10px 12px;flex:1;white-space:nowrap}
- .hero .bridge{width:520px;right:-240px;bottom:-15px;opacity:.34}
- [data-look=navy] .panorama::before{right:-40px;width:560px;top:70px;opacity:.5;mask-image:linear-gradient(90deg,transparent 20%,#000 96%)}
- [data-look=navy] .panorama:after{background:linear-gradient(90deg,#061a34a3 0%,#061a3480 62%,#0b274450),linear-gradient(0deg,#0b294a 27%,transparent 91%)}
- .searchbox{width:100%;margin-top:12px}
- .headline h2{font-size:1.85rem}
- section.classroom{padding:24px 0 40px}
- .groups{gap:6px 18px;margin:10px 0 17px;justify-content:start;border-bottom:0}
- .groups button{font-size:.87rem;padding:7px 0;min-height:40px}
- .palette{padding:7px 11px;font-size:.8rem;gap:6px}
- .palette svg{width:17px}
- .brand{gap:10px}
- .caption{padding:16px}
-}
-@media(max-width:555px){
- .class-nav svg{display:none}
- nav a{font-size:.85rem;padding:8px 1px}
- .groups{gap:7px}
- .groups button,.groups button[aria-pressed=true]{border:1px solid #d6dfe9;border-radius:24px;padding:6px 13px;min-height:39px}
- .groups button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
- .hero .role span{display:block}
- .hero .cta .btn{max-width:185px}
-}
-@media(max-width:375px){
- .wrap,.classroom .wrap{padding-inline:13px}
- .palette span{display:none}
- .palette{width:40px;padding:0;justify-content:center}
- nav a{font-size:.78rem}
- .hero-grid .portrait{width:86px;height:110px;left:13px}
- .hero-grid>div:first-child{grid-template-columns:92px minmax(0,1fr);column-gap:16px;grid-template-rows:24px 96px auto auto auto}
- .hero .overline{font-size:.55rem}
- .hero h1{font-size:1.38rem}
- .hero .specialties{font-size:1rem}
- .hero .cta .btn{font-size:.87rem;padding-inline:6px}
-}
-@media(prefers-reduced-motion:reduce){.more{transition:none}}
- 
-@media(max-width:740px){
-  [data-look=navy] .panorama::before{mask-image:linear-gradient(to bottom,#000 45%,transparent 97%);opacity:.45}
-  .hero-grid .role{margin-top:12px}
-  .hero-grid .specialties{line-height:1.55;text-wrap:wrap;margin-top:10px}
-}
-@media(max-width:555px){
-  .ready .groups{display:grid;grid-template-columns:max-content max-content max-content;gap:6px}
-  .groups button{font-size:.84rem;padding:5px 10px}
-  .groups button:nth-child(4){grid-column:1}
-  .groups button:nth-child(5){grid-column:2}
-  .hero-grid .specialties span:last-child{display:block}
-}
-@media(max-width:360px){
-  .groups button{padding:5px 8px;font-size:.8rem}
-}
-@media(max-width:335px){
-  .hero-grid .specialties{font-size:.89rem}
-}</style>
+<script src="classroom.js?v=3ec2f8bf1" defer></script>
+<script src="effects.js" defer></script>
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="effects.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -209,9 +38,9 @@ section.classroom{background:linear-gradient(#fff 0%,#f4f7fb 90%);padding:35px 0
     </button>
 </div></header>
 <main id="main">
-<section class="hero"><div class="panorama cover" aria-hidden="true"></div><svg class="bridge" aria-hidden="true" viewBox="0 0 960 600" fill="none" stroke="currentColor" stroke-width="1.3"><g transform="rotate(-4 345 400)"><path stroke-width="3" d="M321 522L343 48h4l24 474M331 350h28M327 422h36"/><path d="M340 208L306 422"/><path d="M350 208L384 422"/><path d="M340 196L287 422"/><path d="M350 196L403 422"/><path d="M340 183L267 422"/><path d="M350 183L423 422"/><path d="M340 171L248 422"/><path d="M350 171L442 422"/><path d="M340 159L228 422"/><path d="M350 159L462 422"/><path d="M340 146L209 422"/><path d="M350 146L481 422"/><path d="M340 134L189 422"/><path d="M350 134L501 422"/><path d="M340 122L170 422"/><path d="M350 122L520 422"/><path d="M340 109L151 422"/><path d="M350 109L539 422"/><path d="M340 97L131 422"/><path d="M350 97L559 422"/><path d="M340 85L112 422"/><path d="M350 85L578 422"/><path d="M340 72L92 422"/><path d="M350 72L598 422"/><path d="M340 60L73 422"/><path d="M350 60L617 422"/><path d="M340 48L53 422"/><path d="M350 48L637 422"/><path stroke-width="3" d="M738 522L760 168h4l24 354M748 350h28M744 422h36"/><path d="M757 261L732 422"/><path d="M767 261L792 422"/><path d="M757 254L722 422"/><path d="M767 254L802 422"/><path d="M757 247L712 422"/><path d="M767 247L812 422"/><path d="M757 240L702 422"/><path d="M767 240L822 422"/><path d="M757 232L692 422"/><path d="M767 232L832 422"/><path d="M757 225L682 422"/><path d="M767 225L842 422"/><path d="M757 218L671 422"/><path d="M767 218L853 422"/><path d="M757 211L661 422"/><path d="M767 211L863 422"/><path d="M757 203L651 422"/><path d="M767 203L873 422"/><path d="M757 196L641 422"/><path d="M767 196L883 422"/><path d="M757 189L631 422"/><path d="M767 189L893 422"/><path d="M757 182L621 422"/><path d="M767 182L903 422"/><path d="M757 175L611 422"/><path d="M767 175L913 422"/><path d="M757 168L600 422"/><path d="M767 168L924 422"/>
-    <path stroke-width="2" d="M0 422H960M0 438H960M0 414H960"/><path d="M0 423l12 14 12-14M24 423l12 14 12-14M48 423l12 14 12-14M72 423l12 14 12-14M96 423l12 14 12-14M120 423l12 14 12-14M144 423l12 14 12-14M168 423l12 14 12-14M192 423l12 14 12-14M216 423l12 14 12-14M240 423l12 14 12-14M264 423l12 14 12-14M288 423l12 14 12-14M312 423l12 14 12-14M336 423l12 14 12-14M360 423l12 14 12-14M384 423l12 14 12-14M408 423l12 14 12-14M432 423l12 14 12-14M456 423l12 14 12-14M480 423l12 14 12-14M504 423l12 14 12-14M528 423l12 14 12-14M552 423l12 14 12-14M576 423l12 14 12-14M600 423l12 14 12-14M624 423l12 14 12-14M648 423l12 14 12-14M672 423l12 14 12-14M696 423l12 14 12-14M720 423l12 14 12-14M744 423l12 14 12-14M768 423l12 14 12-14M792 423l12 14 12-14M816 423l12 14 12-14M840 423l12 14 12-14M864 423l12 14 12-14M888 423l12 14 12-14M912 423l12 14 12-14M936 423l12 14 12-14"/><path stroke-dasharray="8 6" d="M345 0V600M762 100V600M0 49H600M0 169H960"/><path d="M300 527h90v10h-90zM722 527h80v10h-80zM0 538H960M300 548h100m-160 7h130m-90 10h170"/></g></svg><div class="wrap hero-grid">
-  <div>
+<section class="hero"><div class="panorama cover" aria-hidden="true"></div><div class="spot" aria-hidden="true"></div><svg class="bridge draw" aria-hidden="true" viewBox="0 0 960 600" fill="none" stroke="currentColor" stroke-width="1.3"><g transform="rotate(-4 345 400)"><path pathLength="1" stroke-width="3" d="M321 522L343 48h4l24 474M331 350h28M327 422h36"/><path pathLength="1" d="M340 208L306 422"/><path pathLength="1" d="M350 208L384 422"/><path pathLength="1" d="M340 196L287 422"/><path pathLength="1" d="M350 196L403 422"/><path pathLength="1" d="M340 183L267 422"/><path pathLength="1" d="M350 183L423 422"/><path pathLength="1" d="M340 171L248 422"/><path pathLength="1" d="M350 171L442 422"/><path pathLength="1" d="M340 159L228 422"/><path pathLength="1" d="M350 159L462 422"/><path pathLength="1" d="M340 146L209 422"/><path pathLength="1" d="M350 146L481 422"/><path pathLength="1" d="M340 134L189 422"/><path pathLength="1" d="M350 134L501 422"/><path pathLength="1" d="M340 122L170 422"/><path pathLength="1" d="M350 122L520 422"/><path pathLength="1" d="M340 109L151 422"/><path pathLength="1" d="M350 109L539 422"/><path pathLength="1" d="M340 97L131 422"/><path pathLength="1" d="M350 97L559 422"/><path pathLength="1" d="M340 85L112 422"/><path pathLength="1" d="M350 85L578 422"/><path pathLength="1" d="M340 72L92 422"/><path pathLength="1" d="M350 72L598 422"/><path pathLength="1" d="M340 60L73 422"/><path pathLength="1" d="M350 60L617 422"/><path pathLength="1" d="M340 48L53 422"/><path pathLength="1" d="M350 48L637 422"/><path pathLength="1" stroke-width="3" d="M738 522L760 168h4l24 354M748 350h28M744 422h36"/><path pathLength="1" d="M757 261L732 422"/><path pathLength="1" d="M767 261L792 422"/><path pathLength="1" d="M757 254L722 422"/><path pathLength="1" d="M767 254L802 422"/><path pathLength="1" d="M757 247L712 422"/><path pathLength="1" d="M767 247L812 422"/><path pathLength="1" d="M757 240L702 422"/><path pathLength="1" d="M767 240L822 422"/><path pathLength="1" d="M757 232L692 422"/><path pathLength="1" d="M767 232L832 422"/><path pathLength="1" d="M757 225L682 422"/><path pathLength="1" d="M767 225L842 422"/><path pathLength="1" d="M757 218L671 422"/><path pathLength="1" d="M767 218L853 422"/><path pathLength="1" d="M757 211L661 422"/><path pathLength="1" d="M767 211L863 422"/><path pathLength="1" d="M757 203L651 422"/><path pathLength="1" d="M767 203L873 422"/><path pathLength="1" d="M757 196L641 422"/><path pathLength="1" d="M767 196L883 422"/><path pathLength="1" d="M757 189L631 422"/><path pathLength="1" d="M767 189L893 422"/><path pathLength="1" d="M757 182L621 422"/><path pathLength="1" d="M767 182L903 422"/><path pathLength="1" d="M757 175L611 422"/><path pathLength="1" d="M767 175L913 422"/><path pathLength="1" d="M757 168L600 422"/><path pathLength="1" d="M767 168L924 422"/>
+    <path pathLength="1" stroke-width="2" d="M0 422H960M0 438H960M0 414H960"/><path pathLength="1" d="M0 423l12 14 12-14M24 423l12 14 12-14M48 423l12 14 12-14M72 423l12 14 12-14M96 423l12 14 12-14M120 423l12 14 12-14M144 423l12 14 12-14M168 423l12 14 12-14M192 423l12 14 12-14M216 423l12 14 12-14M240 423l12 14 12-14M264 423l12 14 12-14M288 423l12 14 12-14M312 423l12 14 12-14M336 423l12 14 12-14M360 423l12 14 12-14M384 423l12 14 12-14M408 423l12 14 12-14M432 423l12 14 12-14M456 423l12 14 12-14M480 423l12 14 12-14M504 423l12 14 12-14M528 423l12 14 12-14M552 423l12 14 12-14M576 423l12 14 12-14M600 423l12 14 12-14M624 423l12 14 12-14M648 423l12 14 12-14M672 423l12 14 12-14M696 423l12 14 12-14M720 423l12 14 12-14M744 423l12 14 12-14M768 423l12 14 12-14M792 423l12 14 12-14M816 423l12 14 12-14M840 423l12 14 12-14M864 423l12 14 12-14M888 423l12 14 12-14M912 423l12 14 12-14M936 423l12 14 12-14"/><path stroke-dasharray="8 6" d="M345 0V600M762 100V600M0 49H600M0 169H960"/><path pathLength="1" d="M300 527h90v10h-90zM722 527h80v10h-80zM0 538H960M300 548h100m-160 7h130m-90 10h170"/></g></svg><div class="wrap hero-grid">
+  <div class="intro-anim">
     <div class="overline" lang="en">CIVIL ENGINEERING EDUCATION</div>
     <h1>ผศ.ดร.ปิยรัตน์ <span>เปาเล้ง</span></h1>
     <p class="role">ภาควิชาครุศาสตร์โยธา <span>คณะครุศาสตร์อุตสาหกรรม มจพ.</span></p>
@@ -232,90 +61,77 @@ section.classroom{background:linear-gradient(#fff 0%,#f4f7fb 90%);padding:35px 0
       <article class="course" id="course-coop" data-group="work" data-key="ฝึกงาน สหกิจ cwie coop" style="--x:0%;--y:0.00000%">
         <div class="cover" aria-hidden="true"><span>01</span></div>
         <div class="caption">
-          <h3><a href="#course-coop">สหกิจศึกษา</a></h3>
+          <h3><a href="course-coop.html">สหกิจศึกษา</a></h3>
           <p lang="en">COOPERATIVE EDUCATION</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>จากงานที่ได้รับมอบหมายสู่โครงงานสหกิจ</strong><p>เมื่อพบว่างานตรวจแบบใช้เวลานาน ลองบันทึกว่าเวลาส่วนใหญ่หมดไปกับขั้นตอนไหน แล้วคุยกับพี่เลี้ยงว่าจะปรับวิธีทำงานและวัดผลอย่างไร</p></div>
       </article>
       <article class="course" id="course-drawing" data-group="design" data-key="แบบ ภาพฉาย รูปตัด" style="--x:100%;--y:0.00000%">
         <div class="cover" aria-hidden="true"><span>02</span></div>
         <div class="caption">
-          <h3><a href="#course-drawing">เขียนแบบทางวิศวกรรม</a></h3>
+          <h3><a href="course-drawing.html">เขียนแบบทางวิศวกรรม</a></h3>
           <p lang="en">ENGINEERING DRAWING</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>ชิ้นงานเดียวกัน มองได้กี่ด้าน</strong><p>ลองวางชิ้นงานที่มีรูเจาะบนโต๊ะ แล้ววาดภาพด้านหน้า ด้านบน และด้านข้างเทียบกัน ส่วนที่มองไม่เห็นจากด้านหนึ่งอาจปรากฏชัดในอีกด้าน</p></div>
       </article>
       <article class="course" id="course-bim" data-group="design" data-key="BIM MDDEL building information modeling modelling แบบจำลอง" style="--x:0%;--y:33.33333%">
         <div class="cover" aria-hidden="true"><span>03</span></div>
         <div class="caption">
-          <h3><a href="#course-bim">เทคโนโลยีสารสนเทศอาคาร</a></h3>
+          <h3><a href="course-bim.html">เทคโนโลยีสารสนเทศอาคาร</a></h3>
           <p lang="en">COMP PROG IN BUILD INFO MODEL</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>เมื่อท่อกับคานอยู่ในตำแหน่งเดียวกัน</strong><p>ลองซ้อนแบบจำลองโครงสร้างกับงานระบบในอาคารเดียวกัน หมุนดูจุดที่แนวท่อตัดผ่านคาน แล้วเปิดดูระดับและขนาดของชิ้นส่วนทั้งสองเพื่อหารือกับทีมออกแบบ</p></div>
       </article>
       <article class="course" id="course-building-1" data-group="structure" data-key="โครงสร้างอาคาร I building structure 1 คาน เสา" style="--x:100%;--y:33.33333%">
         <div class="cover" aria-hidden="true"><span>04</span></div>
         <div class="caption">
-          <h3><a href="#course-building-1">โครงสร้างอาคาร 1</a></h3>
+          <h3><a href="course-building-1.html">โครงสร้างอาคาร 1</a></h3>
           <p lang="en">BUILDING STRUCTURE I</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>น้ำหนักจากพื้นเดินทางไปถึงดินได้อย่างไร</strong><p>ลองเริ่มจากโต๊ะหนึ่งตัวบนพื้นอาคารแบบพื้นวางบนคาน แล้วไล่เส้นทางของน้ำหนักจากพื้นไปยังคาน เสา และฐานราก ก่อนถ่ายลงสู่ดิน</p></div>
       </article>
       <article class="course" id="course-advanced" data-group="structure" data-key="advanced str การวิเคราะห์ แบบจำลอง" style="--x:0%;--y:66.66667%">
         <div class="cover" aria-hidden="true"><span>05</span></div>
         <div class="caption">
-          <h3><a href="#course-advanced">วิเคราะห์โครงสร้างขั้นสูง</a></h3>
+          <h3><a href="course-advanced.html">วิเคราะห์โครงสร้างขั้นสูง</a></h3>
           <p lang="en">ADV STRUCTURAL ANALYSIS</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>แบบจำลองสองแบบให้ผลต่างกันเพราะอะไร</strong><p>ลองเปรียบเทียบแบบจำลองโครงข้อแข็งที่มีขนาดและน้ำหนักกระทำเท่ากัน เปลี่ยนเฉพาะความแข็งของรอยต่อ แล้วสังเกตว่าการเคลื่อนตัวและแรงภายในเปลี่ยนไปอย่างไร</p></div>
       </article>
       <article class="course" id="course-analysis-2" data-group="structure" data-key="วิเคราะหโครงสร้าง 2 วิเคราะห์โครงสร้าง II structural analysis 2 STR II โมเมนต์ เมทริกซ์ คาน" style="--x:100%;--y:66.66667%">
         <div class="cover" aria-hidden="true"><span>06</span></div>
         <div class="caption">
-          <h3><a href="#course-analysis-2">วิเคราะห์โครงสร้าง 2</a></h3>
+          <h3><a href="course-analysis-2.html">วิเคราะห์โครงสร้าง 2</a></h3>
           <p lang="en">STRUCTURAL ANALYSIS II</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>คานต่อเนื่องแบ่งโมเมนต์กันอย่างไร</strong><p>ลองพิจารณาคานสองช่วงที่รับน้ำหนักเพียงช่วงเดียว เปรียบเทียบโมเมนต์ที่ปลายคานด้วยวิธีกระจายโมเมนต์และวิธีเมทริกซ์ความแข็ง แล้วเทียบผลที่จุดต่อ</p></div>
       </article>
       <article class="course" id="course-materials" data-group="materials" data-key="materials engineering คอนกรีต กำลังอัด" style="--x:0%;--y:100.00000%">
         <div class="cover" aria-hidden="true"><span>07</span></div>
         <div class="caption">
-          <h3><a href="#course-materials">วัสดุทางวิศวกรรมและการทดสอบ</a></h3>
+          <h3><a href="course-materials.html">วัสดุทางวิศวกรรมและการทดสอบ</a></h3>
           <p lang="en">CIVIL ENGR MATE &amp; TESTING</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>แรงกดสูงสุดกับกำลังอัดต่างกันอย่างไร</strong><p>ตัวอย่างคอนกรีตสองชิ้นอาจรับแรงกดสูงสุดเท่ากันแต่มีพื้นที่หน้าตัดต่างกัน ลองเปรียบเทียบแรงกดสูงสุดต่อหน่วยพื้นที่หน้าตัดของแต่ละชิ้น</p></div>
       </article>
       <article class="course" id="course-building-2" data-group="structure" data-key="โครงสร้างอาคาร II building structure 2 ลม" style="--x:100%;--y:100.00000%">
         <div class="cover" aria-hidden="true"><span>08</span></div>
         <div class="caption">
-          <h3><a href="#course-building-2">โครงสร้างอาคาร 2</a></h3>
+          <h3><a href="course-building-2.html">โครงสร้างอาคาร 2</a></h3>
           <p lang="en">BUILDING STRUCTURE II</p>
-          <div class="more" aria-hidden="true">แนะนำวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+          <div class="more" aria-hidden="true">เข้าหน้าวิชา <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
         </div>
         <div class="intro"><strong>เมื่อแรงมาจากด้านข้างของอาคาร</strong><p>ลองมองอาคารหลายชั้นขณะรับแรงลม แล้วไล่เส้นทางที่แรงถ่ายจากผิวอาคารผ่านพื้นแต่ละชั้นไปยังโครงต้านแรงด้านข้างและฐานราก</p></div>
       </article>
     </div>
     <div class="empty" hidden><p>ไม่พบวิชาที่ตรงกัน ลองค้นด้วยคำสั้น ๆ เช่น “คาน” หรือ “BIM”</p><button type="button">แสดงทุกวิชา</button></div>
-    <dialog id="info" aria-labelledby="subject" aria-describedby="summary">
-      <div class="cover" aria-hidden="true"></div>
-      <button class="close" type="button" aria-label="ปิดคำแนะนำวิชา" autofocus><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
-      <div class="panel">
-        <div class="overline" lang="en">PRP CLASSROOM</div>
-        <h3 id="subject"></h3><p lang="en" class="en"></p>
-        <div id="summary"></div>
-        <div class="actions"><button type="button" class="back">กลับไปเลือกวิชา</button>
-          <button class="copy" type="button"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 15l6-6m-4-2L14 4a4.25 4.25 0 0 1 6 6l-3 3m-4 4-3 3a4.25 4.25 0 0 1-6-6l3-3"/></svg><span>คัดลอกลิงก์</span></button></div>
-        <input id="share-url" readonly hidden aria-label="ลิงก์รายวิชา">
-        <span class="copy-result" role="status"></span>
-      </div>
-    </dialog>
 </div></section>
 <section class="block alt" id="works"><div class="wrap">
   <div class="overline" lang="en">RESEARCH &amp; PROJECTS</div>
@@ -390,15 +206,5 @@ section.classroom{background:linear-gradient(#fff 0%,#f4f7fb 90%);padding:35px 0
 </div></section>
 </main>
 <footer><div class="wrap">© 2026 ผศ.ดร.ปิยรัตน์ เปาเล้ง · ครุศาสตร์โยธา มจพ. <a href="#top">กลับขึ้นด้านบน ↑</a></div></footer>
-<script>
-const switcher=document.querySelector('.palette');
-switcher.addEventListener('click',()=>{
-  const navy=document.documentElement.dataset.look==='navy';
-  document.documentElement.dataset.look=navy?'paper':'navy';
-  const next=navy?'โทนน้ำเงิน':'โทนสว่าง';
-  switcher.querySelector('span').textContent=next;
-  switcher.setAttribute('aria-label','เปลี่ยนเป็น'+next);
-  switcher.title='เปลี่ยนเป็น'+next;
-});
-</script></body>
+</body>
 </html>
