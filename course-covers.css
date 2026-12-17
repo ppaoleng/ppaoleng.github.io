@@ -1,0 +1,15 @@
+/* Artwork is 16:9. Keep the old sprite for the homepage bridge only. */
+.course .cover,.course-hero .art.cover{aspect-ratio:16/9;background:#092749}
+.course .cover::before,.course-hero .art.cover::before{content:none}
+.cover .course-poster{display:block;width:100%;height:100%;object-fit:contain}
+.course .cover .peek{
+  background:linear-gradient(0deg,#051a35 4%,#051a35f5 42%,#051a35b0 70%,#051a3500 100%);
+  font-size:clamp(.9rem,1.12vw,1rem);text-shadow:0 1px 2px #051a35;
+}
+.course.tilting .cover::after{opacity:.55}
+.course .more{width:min(10%,31px);height:auto;aspect-ratio:1;top:10px;right:3%}
+.course .more svg{width:56%;height:auto}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .course .course-poster{transition:transform .48s}
+  .course:hover .course-poster{transform:scale(1.018)}
+}

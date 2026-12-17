@@ -24,6 +24,7 @@
 <script src="effects.js" defer></script>
 <link rel="stylesheet" href="home.css">
 <link rel="stylesheet" href="effects.css">
+<link rel="stylesheet" href="course-covers.css?v=416aac98fc">
 </head>
 <body id="top">
 <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -58,8 +59,8 @@
     </div>
     <div class="groups tools" role="group" aria-label="กรองหมวดวิชา"><button type="button" data-group="all" aria-pressed="true">ทั้งหมด</button><button type="button" data-group="structure" aria-pressed="false">โครงสร้าง</button><button type="button" data-group="design" aria-pressed="false">เขียนแบบและ BIM</button><button type="button" data-group="materials" aria-pressed="false">วัสดุ</button><button type="button" data-group="work" aria-pressed="false">สหกิจศึกษา</button></div>
     <div class="grid" id="courses">
-      <article class="course" id="course-coop" data-group="work" data-key="ฝึกงาน สหกิจ cwie coop" style="--x:0%;--y:0.00000%">
-        <div class="cover" aria-hidden="true"><span>01</span></div>
+      <article class="course" id="course-coop" data-group="work" data-key="ฝึกงาน สหกิจ cwie coop">
+        <div class="cover" aria-hidden="true"><span>01</span><img class="course-poster" width="1600" height="900" src="prp-coop.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-coop.html">สหกิจศึกษา</a></h3>
           <p lang="en">COOPERATIVE EDUCATION</p>
@@ -67,8 +68,8 @@
         </div>
         <div class="intro"><strong>จากงานที่ได้รับมอบหมายสู่โครงงานสหกิจ</strong><p>เมื่อพบว่างานตรวจแบบใช้เวลานาน ลองบันทึกว่าเวลาส่วนใหญ่หมดไปกับขั้นตอนไหน แล้วคุยกับพี่เลี้ยงว่าจะปรับวิธีทำงานและวัดผลอย่างไร</p></div>
       </article>
-      <article class="course" id="course-drawing" data-group="design" data-key="แบบ ภาพฉาย รูปตัด" style="--x:100%;--y:0.00000%">
-        <div class="cover" aria-hidden="true"><span>02</span></div>
+      <article class="course" id="course-drawing" data-group="design" data-key="แบบ ภาพฉาย รูปตัด">
+        <div class="cover" aria-hidden="true"><span>02</span><img class="course-poster" width="1600" height="900" src="prp-drawing.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-drawing.html">เขียนแบบทางวิศวกรรม</a></h3>
           <p lang="en">ENGINEERING DRAWING</p>
@@ -76,8 +77,8 @@
         </div>
         <div class="intro"><strong>ชิ้นงานเดียวกัน มองได้กี่ด้าน</strong><p>ลองวางชิ้นงานที่มีรูเจาะบนโต๊ะ แล้ววาดภาพด้านหน้า ด้านบน และด้านข้างเทียบกัน ส่วนที่มองไม่เห็นจากด้านหนึ่งอาจปรากฏชัดในอีกด้าน</p></div>
       </article>
-      <article class="course" id="course-bim" data-group="design" data-key="BIM MDDEL building information modeling modelling แบบจำลอง" style="--x:0%;--y:33.33333%">
-        <div class="cover" aria-hidden="true"><span>03</span></div>
+      <article class="course" id="course-bim" data-group="design" data-key="BIM MDDEL building information modeling modelling แบบจำลอง">
+        <div class="cover" aria-hidden="true"><span>03</span><img class="course-poster" width="1600" height="900" src="prp-bim.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-bim.html">เทคโนโลยีสารสนเทศอาคาร</a></h3>
           <p lang="en">COMP PROG IN BUILD INFO MODEL</p>
@@ -85,8 +86,8 @@
         </div>
         <div class="intro"><strong>เมื่อท่อกับคานอยู่ในตำแหน่งเดียวกัน</strong><p>ลองซ้อนแบบจำลองโครงสร้างกับงานระบบในอาคารเดียวกัน หมุนดูจุดที่แนวท่อตัดผ่านคาน แล้วเปิดดูระดับและขนาดของชิ้นส่วนทั้งสองเพื่อหารือกับทีมออกแบบ</p></div>
       </article>
-      <article class="course" id="course-building-1" data-group="structure" data-key="โครงสร้างอาคาร I building structure 1 คาน เสา" style="--x:100%;--y:33.33333%">
-        <div class="cover" aria-hidden="true"><span>04</span></div>
+      <article class="course" id="course-building-1" data-group="structure" data-key="โครงสร้างอาคาร I building structure 1 คาน เสา">
+        <div class="cover" aria-hidden="true"><span>04</span><img class="course-poster" width="1600" height="900" src="prp-building-1.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-building-1.html">โครงสร้างอาคาร 1</a></h3>
           <p lang="en">BUILDING STRUCTURE I</p>
@@ -94,8 +95,8 @@
         </div>
         <div class="intro"><strong>น้ำหนักจากพื้นเดินทางไปถึงดินได้อย่างไร</strong><p>ลองเริ่มจากโต๊ะหนึ่งตัวบนพื้นอาคารแบบพื้นวางบนคาน แล้วไล่เส้นทางของน้ำหนักจากพื้นไปยังคาน เสา และฐานราก ก่อนถ่ายลงสู่ดิน</p></div>
       </article>
-      <article class="course" id="course-advanced" data-group="structure" data-key="advanced str การวิเคราะห์ แบบจำลอง" style="--x:0%;--y:66.66667%">
-        <div class="cover" aria-hidden="true"><span>05</span></div>
+      <article class="course" id="course-advanced" data-group="structure" data-key="advanced str การวิเคราะห์ แบบจำลอง">
+        <div class="cover" aria-hidden="true"><span>05</span><img class="course-poster" width="1600" height="900" src="prp-advanced.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-advanced.html">วิเคราะห์โครงสร้างขั้นสูง</a></h3>
           <p lang="en">ADV STRUCTURAL ANALYSIS</p>
@@ -103,8 +104,8 @@
         </div>
         <div class="intro"><strong>แบบจำลองสองแบบให้ผลต่างกันเพราะอะไร</strong><p>ลองเปรียบเทียบแบบจำลองโครงข้อแข็งที่มีขนาดและน้ำหนักกระทำเท่ากัน เปลี่ยนเฉพาะความแข็งของรอยต่อ แล้วสังเกตว่าการเคลื่อนตัวและแรงภายในเปลี่ยนไปอย่างไร</p></div>
       </article>
-      <article class="course" id="course-analysis-2" data-group="structure" data-key="วิเคราะหโครงสร้าง 2 วิเคราะห์โครงสร้าง II structural analysis 2 STR II โมเมนต์ เมทริกซ์ คาน" style="--x:100%;--y:66.66667%">
-        <div class="cover" aria-hidden="true"><span>06</span></div>
+      <article class="course" id="course-analysis-2" data-group="structure" data-key="วิเคราะหโครงสร้าง 2 วิเคราะห์โครงสร้าง II structural analysis 2 STR II โมเมนต์ เมทริกซ์ คาน">
+        <div class="cover" aria-hidden="true"><span>06</span><img class="course-poster" width="1600" height="900" src="prp-analysis-2.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-analysis-2.html">วิเคราะห์โครงสร้าง 2</a></h3>
           <p lang="en">STRUCTURAL ANALYSIS II</p>
@@ -112,8 +113,8 @@
         </div>
         <div class="intro"><strong>คานต่อเนื่องแบ่งโมเมนต์กันอย่างไร</strong><p>ลองพิจารณาคานสองช่วงที่รับน้ำหนักเพียงช่วงเดียว เปรียบเทียบโมเมนต์ที่ปลายคานด้วยวิธีกระจายโมเมนต์และวิธีเมทริกซ์ความแข็ง แล้วเทียบผลที่จุดต่อ</p></div>
       </article>
-      <article class="course" id="course-materials" data-group="materials" data-key="materials engineering คอนกรีต กำลังอัด" style="--x:0%;--y:100.00000%">
-        <div class="cover" aria-hidden="true"><span>07</span></div>
+      <article class="course" id="course-materials" data-group="materials" data-key="materials engineering คอนกรีต กำลังอัด">
+        <div class="cover" aria-hidden="true"><span>07</span><img class="course-poster" width="1600" height="900" src="prp-materials.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-materials.html">วัสดุทางวิศวกรรมและการทดสอบ</a></h3>
           <p lang="en">CIVIL ENGR MATE &amp; TESTING</p>
@@ -121,8 +122,8 @@
         </div>
         <div class="intro"><strong>แรงกดสูงสุดกับกำลังอัดต่างกันอย่างไร</strong><p>ตัวอย่างคอนกรีตสองชิ้นอาจรับแรงกดสูงสุดเท่ากันแต่มีพื้นที่หน้าตัดต่างกัน ลองเปรียบเทียบแรงกดสูงสุดต่อหน่วยพื้นที่หน้าตัดของแต่ละชิ้น</p></div>
       </article>
-      <article class="course" id="course-building-2" data-group="structure" data-key="โครงสร้างอาคาร II building structure 2 ลม" style="--x:100%;--y:100.00000%">
-        <div class="cover" aria-hidden="true"><span>08</span></div>
+      <article class="course" id="course-building-2" data-group="structure" data-key="โครงสร้างอาคาร II building structure 2 ลม">
+        <div class="cover" aria-hidden="true"><span>08</span><img class="course-poster" width="1600" height="900" src="prp-building-2.svg" alt="" loading="lazy" decoding="async"></div>
         <div class="caption">
           <h3><a href="course-building-2.html">โครงสร้างอาคาร 2</a></h3>
           <p lang="en">BUILDING STRUCTURE II</p>
