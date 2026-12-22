@@ -1,0 +1,68 @@
+/* course-coop.css: แถบสถิติ ไอคอนหัวข้อ เส้นเวลากำหนดการ และการ์ดโควตา (ใช้กับ course-coop.html เท่านั้น) */
+
+/* ---------- แถบสถิติ ---------- */
+.coop-stats{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid #d8e2ee;border-radius:14px;box-shadow:0 8px 24px -18px rgba(16,42,76,.35);overflow:hidden}
+.coop-stats li{display:flex;align-items:center;gap:12px;padding:16px 18px;min-width:0}
+.coop-stats li+li{border-left:1px solid #e3eaf3}
+.cs-ico{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#fbf3de;color:#8a6a22;border:1px solid #efdfb4}
+.cs-txt{display:flex;flex-direction:column;min-width:0}
+.cs-txt b{font-size:1.45rem;line-height:1.2;color:#102a4c;font-weight:800}
+.cs-txt b small{font-size:.9rem;font-weight:700;color:#475d76}
+.cs-txt>span{font-size:.82rem;color:#475d76;line-height:1.4}
+
+/* ---------- ไอคอนหน้าหัวข้อ ---------- */
+.part-title{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:12px;scroll-margin-top:132px}
+.part-title::after{grid-column:2;margin:6px 0 0}
+.pt-ico{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#fbf3de;color:#8a6a22;border:1px solid #ecd9a8}
+.pt-ico svg{width:20px;height:20px}
+
+/* ---------- เส้นเวลากำหนดการ ---------- */
+.coop-tl{position:relative}
+.coop-tl::before{content:"";position:absolute;left:-3px;top:0;width:3px;height:var(--tl-fill,0px);background:#bd9040;border-radius:2px}
+.coop-tl.tl-on .step::before{background:#b9c8da}
+.coop-tl.tl-on .step.is-done::before{background:#bd9040}
+.coop-tl.tl-on .step.is-next::before{background:#bd9040;box-shadow:0 0 0 4px rgba(189,144,64,.3)}
+.step.is-done{background:#f7f9fc;border-color:#e2e9f2}
+.step.is-done b{color:#4d6178}
+.step.is-done>span{color:#56697f}
+.step.is-next{background:#fffaf0;border-color:#c9a24b;box-shadow:0 0 0 3px rgba(201,162,75,.18)}
+.tl-tag{font-style:normal;font-size:.74rem;font-weight:700;border-radius:99px;padding:1px 10px;margin-left:8px;white-space:nowrap;vertical-align:1px;display:inline-block;line-height:1.5}
+.tl-tag.done{background:#e4f3ea;color:#1d6b46}
+.tl-tag.next{background:#102a4c;color:#f6d590}
+
+.tl-summary{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;background:#fff;border:1px solid #d8e2ee;border-radius:14px;padding:14px 18px;margin:-14px 0 20px}
+.tl-text{flex:1 1 260px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.tl-text strong{color:#102a4c;font-size:1.02rem}
+.tl-text span{color:#475d76;font-size:.9rem}
+.tl-bar{flex:1 1 200px;height:10px;border-radius:99px;background:#e3eaf3;overflow:hidden}
+.tl-bar i{display:block;height:100%;background:linear-gradient(90deg,#c9a24b,#bd9040);border-radius:99px}
+
+/* ---------- การ์ดโควตาสถานประกอบการ ---------- */
+.tile-quota{background:linear-gradient(180deg,#fffcf3,#fff 60%)}
+.new-badge{display:inline-block;vertical-align:2px;margin-left:6px;padding:1px 10px;border-radius:99px;background:#f6d590;color:#5e4510;border:1px solid #c9a24b;font-size:.72rem;font-weight:800;letter-spacing:.04em;line-height:1.5}
+
+@media (prefers-reduced-motion:no-preference){
+  .step.is-next::before{animation:tl-pulse 2.2s ease-out infinite}
+  .tl-bar i{transition:width .8s cubic-bezier(.2,.7,.2,1)}
+  .coop-tl::before{transition:height .8s cubic-bezier(.2,.7,.2,1)}
+}
+@keyframes tl-pulse{0%{box-shadow:0 0 0 0 rgba(189,144,64,.5)}70%{box-shadow:0 0 0 9px rgba(189,144,64,0)}100%{box-shadow:0 0 0 0 rgba(189,144,64,0)}}
+
+@media (max-width:920px){
+  .coop-stats li{padding:14px 14px}
+  .cs-ico{width:40px;height:40px}
+}
+@media (max-width:700px){
+  .coop-stats{grid-template-columns:repeat(2,1fr)}
+  .coop-stats li{padding:12px 12px;gap:10px}
+  .cs-ico{width:36px;height:36px;border-radius:10px}
+  .cs-txt b{font-size:1.3rem}
+  .coop-stats li:nth-child(3),.coop-stats li:nth-child(4){border-top:1px solid #e3eaf3}
+  .coop-stats li:nth-child(3){border-left:0}
+  .part-title{scroll-margin-top:118px}
+  .tl-summary{padding:12px 14px}
+}
+@media (max-width:380px){
+  .cs-ico{display:none}
+}
+@media print{.tl-tag{border:1px solid #999}}
