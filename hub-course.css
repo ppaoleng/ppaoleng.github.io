@@ -1,0 +1,42 @@
+/* hub-course.css: ใช้กับหน้าวิชาเดิม 8 หน้า ปรับให้เข้ากับแถบเมนูใหม่ และเพิ่มโหมดมืดทั้งหน้า */
+.course-page{--h-serif:"Source Serif 4","Noto Serif Thai",Georgia,serif}
+.course-page h1,.course-page .part-title,.course-page .about h2,.course-page .old-room h2{font-family:var(--h-serif);font-weight:600}
+.course-page .lessonbar{top:72px}
+.course-page .crumbs{width:auto}
+.course-page .lessonbar,.course-page .pager{width:auto}
+.course-page .progress{display:none}
+html:has(.course-page){scroll-padding-top:140px}
+.part-ix{margin:0 0 26px;background:#fff;border:1px solid #d8e2ee;padding:18px 22px;border-radius:14px}
+.part-ix h2{font-size:1.2rem;margin:0 0 4px;color:#102a4c}.part-ix h2::after{display:none}
+.part-ix p{margin:0 0 12px;color:#475d76}
+.part-ix .doc::before{content:none}
+.part-ix a{margin:0 8px 6px 0}
+@media(max-width:920px){html:has(.course-page){scroll-padding-top:80px}}
+
+[data-theme=dark] body.course-page{background:#0a1626;color:#e6eefa;--ink:#f3f7ff;--muted:#b3c2d6;--line:#2b4261;--accent:#a5caf2;--accent-soft:#1b3252;--surface:#122541;--bg:#0a1626}
+[data-theme=dark] .course-page a{--accent:#a5caf2}
+[data-theme=dark] .lessonbar{background:#0a1626f5;border-color:#2b4261}
+[data-theme=dark] .lessonbar a{background:#122541;border-color:#33507a;color:#dbe7f6}
+[data-theme=dark] .lessonbar a[aria-current]{background:#f4d495;border-color:#f4d495;color:#0b1e39}
+[data-theme=dark] :is(.teaser,.ep,.step,.tile,.pager a,.coop-stats,.tl-summary,.part-ix){background:#122541;border-color:#2b4261;box-shadow:none}
+[data-theme=dark] .teaser{border-left-color:#c9a24b}
+[data-theme=dark] .tile{border-top-color:#c9a24b}
+[data-theme=dark] :is(.teaser strong,.ep h3,.step b,.tile h3,.pager a,.about h2,.part-title,.cs-txt b,.tl-text strong,.part-ix h2,.step.is-done b){color:#f3f7ff}
+[data-theme=dark] :is(.teaser p,.ep .topic,.step span,.tile p,.pager small,.about p,.about ul,.cs-txt b small,.cs-txt>span,.tl-text span,.videos figcaption,.status,.part-ix p,.step.is-done>span){color:#b9c8dc}
+[data-theme=dark] :is(.teaser .label,.break){color:#f4d495}
+[data-theme=dark] .ep.one .side{border-color:#2b4261}
+[data-theme=dark] .ep-no{background:#1f3a60}
+[data-theme=dark] .doc{background:#193254;border-color:#3d5b86;color:#cfe3fb}
+[data-theme=dark] .doc:hover{background:#21406b}
+[data-theme=dark] .doc::before{background:#0a1626}
+[data-theme=dark] .steps{border-color:#33507a}
+[data-theme=dark] .step::before{border-color:#0a1626}
+[data-theme=dark] .step.is-done{background:#0f2038;border-color:#25395a}
+[data-theme=dark] .step.is-next{background:#2a2a20;border-color:#c9a24b}
+[data-theme=dark] .step .tl-tag.done{background:#17442f;color:#c9f2da}
+[data-theme=dark] .step .tl-tag.next{background:#f4d495;color:#0b1e39}
+[data-theme=dark] .coop-stats li+li{border-color:#2b4261}
+[data-theme=dark] :is(.cs-ico,.pt-ico){background:#2a2f33;color:#f4d495;border-color:#5c5030}
+[data-theme=dark] .tl-bar{background:#25395a}
+[data-theme=dark] .old-room{background:#0f2038;border:1px solid #2b4261}
+[data-theme=dark] .back-room a{color:#a5caf2}
