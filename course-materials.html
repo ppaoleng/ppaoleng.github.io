@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="th" data-look="navy">
+<html lang="th" data-look="navy" data-lang="th" data-theme="light" data-title-en="Civil Engineering Materials and Testing | Piyarat Paoleng">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>try{var l=localStorage.getItem('prp-look');if(l==='paper'||l==='navy')document.documentElement.dataset.look=l}catch(e){}</script>
+<script>(function(d){var r=d.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}},q=/[?&]lang=(th|en)\b/.exec(location.search),t=g('prp-theme'),k=g('prp-look');r.classList.add('js');r.dataset.lang=q?q[1]:g('prp-lang')==='en'?'en':'th';r.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';r.dataset.look=r.dataset.theme==='dark'?'navy':k==='paper'&&!t?'paper':'navy'})(document)</script>
 <title>วัสดุทางวิศวกรรมและการทดสอบ | ผศ.ดร.ปิยรัตน์ เปาเล้ง</title>
 <meta name="description" content="หน้าวิชาวัสดุทางวิศวกรรมและการทดสอบ (CIVIL ENGR MATE &amp; TESTING) โดย ผศ.ดร.ปิยรัตน์ เปาเล้ง ภาควิชาครุศาสตร์โยธา มจพ.">
 <link rel="canonical" href="https://ppaoleng.github.io/course-materials.html">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%230b2344'/%3E%3Ctext x='20' y='30' font-family='Georgia' font-size='30' text-anchor='middle' fill='%23f4d495'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&amp;family=Noto+Serif+Thai:wght@500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="classroom.css">
 <link rel="stylesheet" href="home.css">
@@ -24,14 +24,17 @@
 <link rel="stylesheet" href="course.css">
 <link rel="stylesheet" href="course-covers.css?v=416aac98fc">
 <script src="effects.js" defer></script>
+<link rel="stylesheet" href="hub.css?v=a56c5216ef">
+<link rel="stylesheet" href="hub-course.css?v=a56c5216ef">
+<script src="hub-i18n.js?v=a56c5216ef" defer></script>
+<script src="hub.js?v=a56c5216ef" defer></script>
 </head>
 <body id="top" class="course-page">
-<a class="skip" href="#main">ข้ามไปเนื้อหา</a>
-<header class="top"><div class="wrap bar">
-<a class="brand" href="index.html" aria-label="หน้าแรก"><span class="logo" aria-hidden="true">PRP</span><span class="wordmark" lang="en">Piyarat Paoleng<small>CIVIL ENGINEERING</small></span></a>
-<nav aria-label="เมนูหลัก"><ul><li><a class="class-nav" aria-current="true" href="index.html#classroom"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v5.8q6 4.4 12 0V11M22 9v7"/></svg>ห้องเรียน</a></li><li><a href="index.html#works">ผลงาน</a></li><li><a href="index.html#cv">ประวัติ</a></li><li><a href="index.html#awards">รางวัล</a></li><li><a href="index.html#service">บริการวิชาการ</a></li></ul></nav>
-<button type="button" class="palette" aria-label="เปลี่ยนเป็นโทนสว่าง" title="เปลี่ยนเป็นโทนสว่าง">
-<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g><path class="moon" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg><span>โทนสว่าง</span></button>
+<a class="skip" href="#main"><span class="lt">ข้ามไปเนื้อหา</span><span class="le" lang="en">Skip to content</span></a>
+<header class="hb-top"><div class="hb-bar">
+<a class="hb-brand" href="index.html"><span class="hb-mark" aria-hidden="true">PRP</span><span class="hb-word" lang="en">Piyarat Paoleng<small><span class="lt">วิศวกรรมโยธา มจพ.</span><span class="le" lang="en">Civil Engineering, KMUTNB</span></small></span></a>
+<nav class="hb-nav" aria-label="เมนูหลัก" data-al-th="เมนูหลัก" data-al-en="Main menu"><ul><li><a href="index.html#classroom" aria-current="true"><span class="lt">วิชาเรียน</span><span class="le" lang="en">Courses</span></a></li><li><a href="library.html"><span class="lt">วิดีโอและเอกสาร</span><span class="le" lang="en">Library</span></a></li><li><a href="index.html#works"><span class="lt">งานวิจัย</span><span class="le" lang="en">Research</span></a></li><li><a href="index.html#cv"><span class="lt">ประวัติ</span><span class="le" lang="en">Profile</span></a></li><li><a href="index.html#awards"><span class="lt">รางวัล</span><span class="le" lang="en">Awards</span></a></li><li><a href="index.html#sites"><span class="lt">เว็บไซต์ทั้งหมด</span><span class="le" lang="en">All sites</span></a></li></ul></nav>
+<div class="hb-tools"><button type="button" class="hb-find" aria-label="ค้นหา" data-al-th="ค้นหา" data-al-en="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button><button type="button" class="hb-lang" lang="en" aria-label="Switch to English">EN</button><button type="button" class="hb-theme" aria-label="เปลี่ยนเป็นโหมดมืด"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g><path class="moon" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button><button type="button" class="hb-menu" aria-label="เมนู" data-al-th="เมนู" data-al-en="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="txt"><span class="lt">เมนู</span><span class="le" lang="en">Menu</span></span></button></div>
 </div></header>
 <main id="main">
 <section class="course-hero"><div class="spot" aria-hidden="true"></div><div class="wrap">
@@ -56,6 +59,11 @@
 <p class="back-room"><a href="index.html#classroom">กลับไปเลือกวิชาทั้งหมด</a></p>
 </div>
 </main>
-<footer><div class="wrap">© 2026 ผศ.ดร.ปิยรัตน์ เปาเล้ง · ครุศาสตร์โยธา มจพ. <a href="#top">กลับขึ้นด้านบน ↑</a></div></footer>
+<footer class="hb-foot"><div class="in"><div class="hb-cols">
+<div><h2><span class="lt">วิชาเรียน</span><span class="le" lang="en">Courses</span></h2><ul><li><a href="course-drawing.html"><span class="lt">เขียนแบบทางวิศวกรรม</span><span class="le" lang="en">Engineering Drawing</span></a></li><li><a href="course-bim.html"><span class="lt">เทคโนโลยีสารสนเทศอาคาร</span><span class="le" lang="en">Computer Programs in Building Information Modeling</span></a></li><li><a href="course-building-1.html"><span class="lt">โครงสร้างอาคาร 1</span><span class="le" lang="en">Building Structure I</span></a></li><li><a href="course-advanced.html"><span class="lt">วิเคราะห์โครงสร้างขั้นสูง</span><span class="le" lang="en">Advanced Structural Analysis</span></a></li><li><a href="course-analysis-2.html"><span class="lt">วิเคราะห์โครงสร้าง 2</span><span class="le" lang="en">Structural Analysis II</span></a></li><li><a href="course-materials.html"><span class="lt">วัสดุทางวิศวกรรมและการทดสอบ</span><span class="le" lang="en">Civil Engineering Materials and Testing</span></a></li><li><a href="course-building-2.html"><span class="lt">โครงสร้างอาคาร 2</span><span class="le" lang="en">Building Structure II</span></a></li></ul></div>
+<div><h2><span class="lt">สหกิจและบทเรียน</span><span class="le" lang="en">Co-op and lessons</span></h2><ul><li><a href="course-coop.html"><span class="lt">สหกิจศึกษา</span><span class="le" lang="en">Cooperative Education</span></a></li><li class="deep"><a href="course-coop/coop/"><span class="lt">โปสเตอร์ผลงานสหกิจ</span><span class="le" lang="en">Co-op project posters</span></a></li><li class="deep"><a href="course-coop/companies/"><span class="lt">โควตาสถานประกอบการ</span><span class="le" lang="en">Company places</span></a></li><li><a href="https://ppaoleng.github.io/sa2-ep4-consistent-deformations-v2/"><span class="lt">EP4 การเปลี่ยนรูปร่างสอดคล้อง ฉบับที่ 2</span><span class="le" lang="en">EP4 Consistent Deformations, version 2</span></a></li><li><a href="library.html"><span class="lt">คลังวิดีโอและเอกสาร</span><span class="le" lang="en">Video and document library</span></a></li></ul></div>
+<div><h2><span class="lt">งานวิจัย</span><span class="le" lang="en">Research</span></h2><ul><li><a href="index.html#publications">Research and Articles</a></li><li><a href="index.html#portfolio"><span class="lt">โครงการ</span><span class="le" lang="en">Projects</span></a></li><li><a href="https://ppaoleng.github.io/ttc-materials-lab/">TTC Materials Lab Research</a></li><li><a href="https://scholar.google.com/citations?user=2JuJuNoAAAAJ">Google Scholar</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=57202900161">Scopus</a></li></ul></div>
+<div><h2><span class="lt">เกี่ยวกับ</span><span class="le" lang="en">About</span></h2><ul><li><a href="index.html"><span class="lt">หน้าแรก</span><span class="le" lang="en">Home</span></a></li><li><a href="index.html#cv"><span class="lt">การศึกษาและการทำงาน</span><span class="le" lang="en">Education and career</span></a></li><li><a href="index.html#awards"><span class="lt">รางวัล</span><span class="le" lang="en">Awards</span></a></li><li><a href="index.html#service"><span class="lt">บริการวิชาการ</span><span class="le" lang="en">Academic service</span></a></li><li><a href="index.html#sites"><span class="lt">เว็บไซต์ทั้งหมด</span><span class="le" lang="en">All sites</span></a></li></ul></div>
+</div><div class="hb-end"><span>© 2026 <span class="lt">ผศ.ดร.ปิยรัตน์ เปาเล้ง</span><span class="le" lang="en">Asst. Prof. Dr. Piyarat Paoleng</span></span><span><span class="lt">ภาควิชาครุศาสตร์โยธา มจพ.</span><span class="le" lang="en">Teacher Training in Civil Engineering, KMUTNB</span></span></div></div></footer>
 </body>
 </html>
