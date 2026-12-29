@@ -1,0 +1,82 @@
+/* hero.css: หน้าปกแบบมีชีวิตของเว็บหลัก ใช้ต่อจาก hub.css กฎทั้งหมดอยู่ใต้ .hm */
+.hero-h.hm{--hz:652px;min-height:680px;
+  background:radial-gradient(60% 70% at 74% 62%,#1f6b8f66,transparent 70%),radial-gradient(46% 50% at 96% 96%,#d9a24a55,transparent 70%),linear-gradient(180deg,#071427 0%,#0c2344 55%,#1a3a60 100%)}
+[data-theme=dark] .hero-h.hm{background:radial-gradient(60% 70% at 74% 62%,#17607e55,transparent 70%),linear-gradient(180deg,#050d1a 0%,#091830 60%,#0f2744 100%)}
+.hm-aur,.hm-wave{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-3}
+.hm-wave{z-index:-1}
+.hm-bridge{position:absolute;z-index:-2;right:-14px;bottom:0;height:var(--hz);aspect-ratio:1920/652;pointer-events:none}
+.hero-h.hm .scene{position:absolute;inset:0;width:100%;height:100%;z-index:auto}
+.hero-h.hm .w{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:0;align-items:stretch;padding-top:0;padding-bottom:0;min-height:680px}
+
+/* ข้อความ */
+.hm-txt{align-self:center;padding:56px 0 72px;position:relative;z-index:2}
+.hb .hero-h.hm h1{font-size:clamp(2.7rem,6.1vw,5.3rem);line-height:1.3;margin:0 0 10px;text-wrap:nowrap}
+.hero-h.hm h1 .ti{font-size:.36em;line-height:1.5;margin-bottom:2px}
+.hm h1 .nm{display:block;padding:.06em 0 .12em;color:#fff;background:linear-gradient(100deg,#fff 0%,#fff 30%,#ffe2a6 44%,#f0bd5c 54%,#fff 68%,#fff 100%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-h.hm .role{max-width:31em;font-size:clamp(1.02rem,1.35vw,1.17rem)}
+.hero-h.hm .fields{color:#f4d495;font-weight:500;margin-top:14px}
+.hb main .hm .b1{box-shadow:0 0 0 0 #f4d49500,0 12px 34px -12px #f4d49599}
+.hb main .hm .b2{background:#0b1e3966}
+
+/* รูปตัดพื้นหลัง */
+.hm-who{position:relative;min-height:0}
+.hm-man{position:absolute;left:50%;bottom:-16px;height:min(628px,96%);aspect-ratio:419/665;margin-left:-215px!important;
+  -webkit-mask:linear-gradient(90deg,transparent 0,#000 15%,#000 85%,transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 15%,#000 85%,transparent 100%)}
+.hm-man img{width:100%;height:100%;filter:drop-shadow(0 0 1px #9fd8ff4d) drop-shadow(0 0 22px #58b7e052)}
+.hm-ics{position:absolute;inset:0;pointer-events:none}
+.hm-ic{position:absolute;width:66px;height:66px;display:block}
+.hm-ic svg{width:100%;height:100%;padding:10px;border-radius:18px;background:linear-gradient(145deg,#ffffff2e,#ffffff0d);border:1px solid #ffffff47;box-shadow:0 18px 40px -14px #000a,inset 0 1px 0 #ffffff40;fill:none;stroke:#ffe2a6;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round;box-sizing:border-box}
+.hm-ic.truss{left:1%;top:23%}.hm-ic.cyl{left:62%;top:7%;width:74px;height:74px}.hm-ic.rail{left:-5%;top:54%;width:58px;height:58px}.hm-ic.beam{left:67%;top:37%;width:60px;height:60px}
+.hm-ic.cyl svg,.hm-ic.rail svg{stroke:#a9e4ff}
+
+/* แสงวิ่งในสายเคเบิล ไฟยอดเสา ไฟเมือง */
+.hm .cp{fill:none;stroke:#ffd98a;stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-dasharray:46 1400;stroke-dashoffset:46;opacity:0}
+.hm .lg{fill:url(#hmL);opacity:.45}
+.hm .live path[class^=tw][d*=h2]{fill:none}
+.hm .tw0,.hm .tw1,.hm .tw2,.hm .tw3{fill:none;stroke:#fff0c4;stroke-width:2.8;opacity:0}
+.hm .tr .tw{fill:#1b3252;opacity:1}[data-theme=dark] .hm .tr .tw{fill:#ffdf9a}
+.hm .tr .tf{fill:#d5dfeb}[data-theme=dark] .hm .tr .tf{fill:#9fb3cb}
+
+/* ปุ่มหยุดภาพเคลื่อนไหว */
+.hm-pause{position:absolute;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff66;background:#0b1e39b3;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0;z-index:3}
+.hm-pause:hover{background:#0b1e39;border-color:#f4d495}
+.hm-pause svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.hm-pause .pl2,.hm.still .hm-pause .ps{display:none}.hm.still .hm-pause .pl2{display:block}
+
+@media(prefers-reduced-motion:no-preference){
+  .hm h1 .ti,.hm h1 .nm,.hm .role,.hm .fields,.hm .go{animation:hm-up .9s cubic-bezier(.2,.75,.2,1) both}
+  .hm h1 .nm{animation:hm-up .9s .1s cubic-bezier(.2,.75,.2,1) both,hm-shine 9s 1.2s ease-in-out infinite}
+  .hm .role{animation-delay:.22s}.hm .fields{animation-delay:.32s}.hm .go{animation-delay:.42s}
+  .hm-man img{animation:hm-man 1.2s .1s cubic-bezier(.2,.75,.2,1) both}
+  .hm-ic svg{animation:hm-pop .7s cubic-bezier(.2,1.3,.4,1) both,hm-float 7s ease-in-out infinite}
+  .hm-ic.truss svg{animation-delay:.7s,.7s}.hm-ic.cyl svg{animation-delay:.85s,-2s}.hm-ic.rail svg{animation-delay:1s,-4s}.hm-ic.beam svg{animation-delay:1.15s,-5.5s}
+  .hm .cp{animation:hm-pulse 5.5s 1.6s linear infinite}.hm .cp2{animation-delay:3.4s}
+  .hm .lg{animation:hm-lamp 4s calc(var(--k)*-.7s) ease-in-out infinite}
+  .hm .tw0,.hm .tw1,.hm .tw2,.hm .tw3{animation:hm-win 6s linear infinite}
+  .hm .tw1{animation-delay:-1.5s}.hm .tw2{animation-delay:-3s}.hm .tw3{animation-delay:-4.5s}
+  .hm.still *,.hm.away *{animation-play-state:paused!important}
+}
+@keyframes hm-up{from{opacity:0;transform:translateY(26px)}}
+@keyframes hm-man{from{opacity:0;transform:translateY(36px) scale(.985)}}
+@keyframes hm-pop{from{opacity:0;scale:.4}}
+@keyframes hm-float{50%{transform:translateY(-13px) rotate(3deg)}}
+@keyframes hm-shine{0%,18%{background-position:100% 0}70%,100%{background-position:0 0}}
+@keyframes hm-pulse{0%{stroke-dashoffset:46;opacity:.95}55%{opacity:.95}62%,100%{stroke-dashoffset:-1000;opacity:0}}
+@keyframes hm-lamp{50%{opacity:1}}
+@keyframes hm-win{0%,100%{opacity:0}40%,60%{opacity:.95}}
+
+@media(min-width:1500px){.hero-h.hm,.hero-h.hm .w{min-height:740px}.hero-h.hm{--hz:700px}.hm-man{height:min(690px,96%);margin-left:-235px!important}}
+@media(max-width:1100px){.hero-h.hm{--hz:560px}.hm-ic.rail{left:-2%}}
+@media(max-width:860px){
+  .hero-h.hm{--hz:400px;min-height:0}
+  .hero-h.hm .w{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hm-txt{padding:30px 0 0}
+  .hb .hero-h.hm h1{font-size:clamp(2.35rem,12.2vw,4.4rem);margin-bottom:6px}
+  .hero-h.hm .role{font-size:1rem;line-height:1.6}
+  .hero-h.hm .go{margin-top:20px}
+  .hm-who{height:410px;max-width:430px;width:100%;margin:10px auto 0}
+  .hm-man{height:400px;margin-left:-146px!important}
+  .hm-ic{width:52px;height:52px}.hm-ic svg{border-radius:14px;padding:9px}
+  .hm-ic.truss{left:0;top:11%}.hm-ic.cyl{left:57%;top:4%;width:52px;height:52px}.hm-ic.rail{left:1%;top:33%;width:48px;height:48px}.hm-ic.beam{display:none}
+}
+@media print{.hm canvas,.hm-pause,.hm-ics{display:none}}
